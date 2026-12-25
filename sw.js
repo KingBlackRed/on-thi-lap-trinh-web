@@ -1,4 +1,4 @@
-const cacheName='co3049-web-v1';
+const cacheName='co3049-web-v2';
 const root=new URL('./',self.location).href;
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const cache=await caches.open(cacheName);
